@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cad0580c6bfde142a0a3fe7bf1619a3, type: 3}
+  m_Name: Old Man Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Old Man
+  npcPortrait: {fileID: -7527145504033472756, guid: 3a1824ad67a94f944905d12727e85e1b, type: 3}
+  dialogueLines:
+  - Hello there young man...
+  - Can you help?
+  - Thanks!
+  - I knew you'd help!
+  - Oh... ok...
+  - Maybe next time
+  - Good luck finding those potions...
+  - Thank you for the potions!
+  - Maybe I will open a shop...
+  autoProgressLines: 010000000000000100
+  endDialogueLines: 000000010001010001
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 05720d3a9fdf4ef40a8de4c02c9dcbeb, type: 3}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - Yes
+    - No
+    nextDialogueIndexes: 0200000004000000
+    givesQuest: 0100
+  questInProgressIndex: 6
+  questCompletedIndex: 7
+  quest: {fileID: 11400000, guid: a2c373b1f7a27e44c99460900e27c184, type: 2}
