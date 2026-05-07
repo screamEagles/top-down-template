@@ -16,29 +16,15 @@ MonoBehaviour:
   npcPortrait: {fileID: -7527145504033472756, guid: 2c5554a406e3b304abf7ad73fb50d7ba, type: 3}
   dialogueLines:
   - Hi!
-  - Do you need something?
-  - Well, I am too busy, bye!
-  - Are you sure?
-  - Ok! Bye!
-  autoProgressLines: 0101000000
-  endDialogueLines: 0000010001
+  - I am in a rush
+  - Call me Loo.
+  autoProgressLines: 010101
+  endDialogueLines: 000001
   autoProgressDelay: 0.5
   typingSpeed: 0.025
   voiceSound: {fileID: 8300000, guid: efbf94e0961bb854db671620ee2ce1b6, type: 3}
   voicePitch: 1
-  choices:
-  - dialogueIndex: 1
-    choices:
-    - Yes
-    - No
-    nextDialogueIndexes: 0200000003000000
-    givesQuest: 
-  - dialogueIndex: 3
-    choices:
-    - Yes, I am sure!
-    - I don't know
-    nextDialogueIndexes: 0400000002000000
-    givesQuest: 
+  choices: []
   questInProgressIndex: 0
   questCompletedIndex: 0
   quest: {fileID: 0}
